@@ -1,0 +1,930 @@
+# Copyright (C) 2026 Sitetrail LLC
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Xinu Back in Stock Notifier for Ecommerce Stores 1.0.1\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/xinu-back-in-stock-notifier\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-28T22:59:53+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: xinu-back-in-stock-notifier\n"
+
+#. Plugin Name of the plugin
+#: xinu-back-in-stock-notifier.php
+msgid "Xinu Back in Stock Notifier for Ecommerce Stores"
+msgstr ""
+
+#. Description of the plugin
+#: xinu-back-in-stock-notifier.php
+msgid "Let shoppers join a waitlist for out-of-stock products and variations and email them automatically when stock returns."
+msgstr ""
+
+#. Author of the plugin
+#: xinu-back-in-stock-notifier.php
+msgid "Xinu"
+msgstr ""
+
+#. Author URI of the plugin
+#: xinu-back-in-stock-notifier.php
+msgid "https://www.xinureturns.com"
+msgstr ""
+
+#: includes/Admin/ListTable.php:70
+#: includes/Admin/Page.php:267
+#: includes/Privacy.php:81
+msgid "Product"
+msgstr ""
+
+#: includes/Admin/ListTable.php:71
+#: includes/Admin/Page.php:268
+msgid "SKU"
+msgstr ""
+
+#: includes/Admin/ListTable.php:72
+#: includes/Admin/Page.php:269
+#: includes/Privacy.php:85
+msgid "Email"
+msgstr ""
+
+#: includes/Admin/ListTable.php:73
+#: includes/Admin/Page.php:270
+#: includes/Privacy.php:89
+msgid "Status"
+msgstr ""
+
+#: includes/Admin/ListTable.php:74
+msgid "Signed up"
+msgstr ""
+
+#: includes/Admin/ListTable.php:75
+msgid "Notified"
+msgstr ""
+
+#: includes/Admin/ListTable.php:109
+msgid "No waitlist entries match these filters."
+msgstr ""
+
+#: includes/Admin/ListTable.php:119
+msgid "Select waitlist entry"
+msgstr ""
+
+#. translators: %d: ID of the deleted product.
+#: includes/Admin/ListTable.php:131
+#, php-format
+msgid "#%d (deleted)"
+msgstr ""
+
+#: includes/Admin/ListTable.php:137
+#: includes/Admin/Ui.php:208
+msgid "Delete"
+msgstr ""
+
+#: includes/Admin/ListTable.php:140
+#: includes/Admin/Ui.php:209
+msgid "Send now"
+msgstr ""
+
+#: includes/Admin/ListTable.php:156
+msgid "Delivery unconfirmed"
+msgstr ""
+
+#: includes/Admin/Page.php:77
+#: includes/Admin/Ui.php:50
+msgid "Back in Stock Notifier"
+msgstr ""
+
+#: includes/Admin/Page.php:78
+msgid "Back in Stock"
+msgstr ""
+
+#: includes/Admin/Page.php:108
+msgid "Waitlist entries per page"
+msgstr ""
+
+#: includes/Admin/Page.php:141
+msgid "Settings"
+msgstr ""
+
+#: includes/Admin/Page.php:153
+msgid "You cannot change this waitlist."
+msgstr ""
+
+#: includes/Admin/Page.php:235
+msgid "You cannot edit this product."
+msgstr ""
+
+#: includes/Admin/Page.php:265
+msgid "Product ID"
+msgstr ""
+
+#: includes/Admin/Page.php:266
+msgid "Parent ID"
+msgstr ""
+
+#: includes/Admin/Page.php:271
+msgid "Locale"
+msgstr ""
+
+#: includes/Admin/Page.php:272
+#: includes/Privacy.php:97
+msgid "Consent (UTC)"
+msgstr ""
+
+#: includes/Admin/Page.php:273
+#: includes/Privacy.php:101
+msgid "Confirmed (UTC)"
+msgstr ""
+
+#: includes/Admin/Page.php:274
+#: includes/Privacy.php:105
+msgid "Signed up (UTC)"
+msgstr ""
+
+#: includes/Admin/Page.php:275
+#: includes/Privacy.php:109
+msgid "Notified (UTC)"
+msgstr ""
+
+#: includes/Admin/ProductCount.php:44
+msgid "Waitlist"
+msgstr ""
+
+#: includes/Admin/ProductCount.php:70
+msgid "Back in stock waitlist"
+msgstr ""
+
+#: includes/Admin/ProductCount.php:87
+msgid "No waitlist entries for this product."
+msgstr ""
+
+#: includes/Admin/ProductCount.php:103
+msgid "View entries"
+msgstr ""
+
+#: includes/Admin/ProductCount.php:107
+msgid "Notify now"
+msgstr ""
+
+#: includes/Admin/ProductCount.php:109
+msgid "Available when an in-stock item has shoppers waiting."
+msgstr ""
+
+#: includes/Admin/Ui.php:25
+msgid "Pending"
+msgstr ""
+
+#: includes/Admin/Ui.php:26
+msgid "Waiting"
+msgstr ""
+
+#: includes/Admin/Ui.php:27
+msgid "Queued"
+msgstr ""
+
+#: includes/Admin/Ui.php:28
+msgid "Sending"
+msgstr ""
+
+#: includes/Admin/Ui.php:29
+msgid "Sent"
+msgstr ""
+
+#: includes/Admin/Ui.php:30
+msgid "Failed"
+msgstr ""
+
+#: includes/Admin/Ui.php:48
+msgid "Enabled"
+msgstr ""
+
+#: includes/Admin/Ui.php:48
+msgid "Disabled"
+msgstr ""
+
+#: includes/Admin/Ui.php:51
+msgid "Let shoppers join a waitlist and email them when their item is back in stock."
+msgstr ""
+
+#: includes/Admin/Ui.php:53
+msgid "View waitlist entries"
+msgstr ""
+
+#: includes/Admin/Ui.php:54
+msgid "Edit stock alert email"
+msgstr ""
+
+#: includes/Admin/Ui.php:63
+msgid "Quick help for this screen"
+msgstr ""
+
+#: includes/Admin/Ui.php:65
+msgid "When alerts send"
+msgstr ""
+
+#: includes/Admin/Ui.php:65
+msgid "Alerts go into the WooCommerce queue when a product or variation returns to stock."
+msgstr ""
+
+#: includes/Admin/Ui.php:66
+msgid "Quick start"
+msgstr ""
+
+#: includes/Admin/Ui.php:66
+msgid "Enable the waitlist and save your settings."
+msgstr ""
+
+#: includes/Admin/Ui.php:66
+msgid "Join the waitlist on a sold-out product."
+msgstr ""
+
+#: includes/Admin/Ui.php:66
+msgid "Restock the product and check the alert."
+msgstr ""
+
+#: includes/Admin/Ui.php:67
+msgid "On your storefront"
+msgstr ""
+
+#: includes/Admin/Ui.php:67
+msgid "Display the form automatically or add it with the shortcode."
+msgstr ""
+
+#: includes/Admin/Ui.php:82
+msgid "Save settings"
+msgstr ""
+
+#: includes/Admin/Ui.php:100
+msgid "Settings saved."
+msgstr ""
+
+#. translators: 1: processed entries, 2: skipped entries.
+#: includes/Admin/Ui.php:107
+#, php-format
+msgid "%1$d deleted, %2$d skipped."
+msgstr ""
+
+#. translators: 1: processed entries, 2: skipped entries.
+#: includes/Admin/Ui.php:107
+#, php-format
+msgid "%1$d queued, %2$d skipped."
+msgstr ""
+
+#: includes/Admin/Ui.php:112
+msgid "WooCommerce currently has the stock alert email disabled."
+msgstr ""
+
+#: includes/Admin/Ui.php:112
+msgid "Email settings"
+msgstr ""
+
+#: includes/Admin/Ui.php:115
+msgid "Back-in-stock alerts on this store are handled elsewhere. Your existing entries are available here in read-only mode."
+msgstr ""
+
+#. translators: %s: date the entries were copied.
+#: includes/Admin/Ui.php:119
+#, php-format
+msgid "Entries were copied on %s."
+msgstr ""
+
+#: includes/Admin/Ui.php:136
+msgid "Edit email subjects, headings, and wording in WooCommerce."
+msgstr ""
+
+#: includes/Admin/Ui.php:137
+msgid "Restock alert"
+msgstr ""
+
+#: includes/Admin/Ui.php:139
+msgid "Signup confirmation"
+msgstr ""
+
+#: includes/Admin/Ui.php:142
+msgid "Deleting the plugin keeps your data by default. Enable the option below if you want that action to erase your data permanently."
+msgstr ""
+
+#: includes/Admin/Ui.php:177
+msgid "Waitlist entries"
+msgstr ""
+
+#: includes/Admin/Ui.php:177
+msgid "Export CSV"
+msgstr ""
+
+#: includes/Admin/Ui.php:180
+msgid "Filter by status"
+msgstr ""
+
+#: includes/Admin/Ui.php:181
+msgid "All statuses"
+msgstr ""
+
+#: includes/Admin/Ui.php:186
+msgid "Find a product…"
+msgstr ""
+
+#: includes/Admin/Ui.php:186
+msgid "Filter by product"
+msgstr ""
+
+#: includes/Admin/Ui.php:192
+msgid "Search email"
+msgstr ""
+
+#: includes/Admin/Ui.php:193
+msgid "Filter"
+msgstr ""
+
+#: includes/Admin/Ui.php:198
+msgid "Delete the selected waitlist entries?"
+msgstr ""
+
+#: includes/Admin/Ui.php:206
+#: includes/Admin/Ui.php:207
+msgid "Bulk actions"
+msgstr ""
+
+#: includes/Admin/Ui.php:211
+msgid "Apply"
+msgstr ""
+
+#: includes/Email/BackInStock.php:18
+msgid "Back in stock alert"
+msgstr ""
+
+#: includes/Email/BackInStock.php:19
+msgid "Sent to shoppers on a product’s waitlist when it is back in stock."
+msgstr ""
+
+#: includes/Email/BackInStock.php:29
+msgid "{product_name} is back in stock"
+msgstr ""
+
+#: includes/Email/BackInStock.php:38
+msgid "It’s back in stock"
+msgstr ""
+
+#: includes/Email/BackInStock.php:47
+msgid "Stock can sell out again quickly, so don’t wait too long."
+msgstr ""
+
+#: includes/Email/Confirm.php:18
+msgid "Confirm stock alert"
+msgstr ""
+
+#: includes/Email/Confirm.php:19
+msgid "Asks the shopper to confirm their signup when double opt-in is enabled."
+msgstr ""
+
+#: includes/Email/Confirm.php:29
+msgid "Confirm your stock alert for {product_name}"
+msgstr ""
+
+#: includes/Email/Confirm.php:38
+#: includes/Frontend/Links.php:73
+msgid "Confirm your stock alert"
+msgstr ""
+
+#: includes/Frontend/Ajax.php:86
+msgid "Submit your request using the stock alert form."
+msgstr ""
+
+#: includes/Frontend/Ajax.php:89
+msgid "Please refresh the page and try again."
+msgstr ""
+
+#: includes/Frontend/Ajax.php:95
+#: includes/Frontend/Ajax.php:141
+msgid "Stock notifications are not available right now."
+msgstr ""
+
+#: includes/Frontend/Ajax.php:120
+msgid "Too many requests. Please try again later."
+msgstr ""
+
+#: includes/Frontend/Ajax.php:126
+msgid "Please enter a valid email address."
+msgstr ""
+
+#: includes/Frontend/Ajax.php:134
+msgid "Please agree to receive this stock alert."
+msgstr ""
+
+#: includes/Frontend/Ajax.php:138
+msgid "This item is not eligible for a stock alert. Refresh the page and check its availability."
+msgstr ""
+
+#: includes/Frontend/Ajax.php:147
+msgid "We couldn’t save your request. Please try again."
+msgstr ""
+
+#: includes/Frontend/Form.php:306
+msgid "Some options are sold out. Get an email when one is back."
+msgstr ""
+
+#. translators: %s: number of people waiting for this item.
+#: includes/Frontend/Form.php:336
+#, php-format
+msgid "%s person is waiting for this item."
+msgid_plural "%s people are waiting for this item."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/Frontend/Links.php:73
+msgid "Remove your stock alert"
+msgstr ""
+
+#: includes/Frontend/Links.php:100
+msgid "Use the link in your email to manage your stock alert."
+msgstr ""
+
+#: includes/Frontend/Links.php:142
+msgid "If this alert was still awaiting confirmation, it is now confirmed."
+msgstr ""
+
+#: includes/Frontend/Links.php:142
+msgid "If this stock alert existed, it has been removed."
+msgstr ""
+
+#. translators: %s: number of days.
+#: includes/Privacy.php:25
+#, php-format
+msgid "Waiting requests expire after %s days."
+msgstr ""
+
+#. translators: %s: number of days.
+#: includes/Privacy.php:25
+msgid "Waiting requests do not expire."
+msgstr ""
+
+#. translators: 1: days to retain unconfirmed requests, 2: days to retain sent and failed alerts.
+#: includes/Privacy.php:27
+#, php-format
+msgid "Unconfirmed requests expire after %1$s days. Sent and failed alerts are kept for %2$s days."
+msgstr ""
+
+#: includes/Privacy.php:28
+msgid "When you request a stock alert, we store your email address, the selected item, your language, when you signed up, and when you consented or confirmed if applicable. We also link the signup to your account when you use your account email while signed in. We use this information with your consent to deliver the requested alert through our store’s email provider. Use the unsubscribe link to remove your alert or contact us to request access to or erasure of your data."
+msgstr ""
+
+#: includes/Privacy.php:30
+msgid "Back in Stock Notifier for WooCommerce"
+msgstr ""
+
+#: includes/Privacy.php:43
+#: includes/Privacy.php:57
+#: includes/Privacy.php:77
+msgid "Stock alerts"
+msgstr ""
+
+#: includes/Privacy.php:93
+msgid "Language"
+msgstr ""
+
+#: includes/Privacy.php:141
+msgid "Some stock alerts could not be erased."
+msgstr ""
+
+#: includes/Settings.php:23
+msgid "Signup form"
+msgstr ""
+
+#: includes/Settings.php:24
+msgid "Enable back-in-stock waitlist"
+msgstr ""
+
+#: includes/Settings.php:25
+msgid "Show the form on product pages"
+msgstr ""
+
+#: includes/Settings.php:26
+msgid "Form heading"
+msgstr ""
+
+#: includes/Settings.php:26
+msgid "Out of stock? Get an email when it’s back."
+msgstr ""
+
+#: includes/Settings.php:27
+msgid "Email field label"
+msgstr ""
+
+#: includes/Settings.php:27
+msgid "Email for a stock alert"
+msgstr ""
+
+#: includes/Settings.php:28
+msgid "Button text"
+msgstr ""
+
+#: includes/Settings.php:28
+msgid "Notify me"
+msgstr ""
+
+#: includes/Settings.php:29
+msgid "Signup message"
+msgstr ""
+
+#: includes/Settings.php:29
+msgid "Thanks. We’ll email you when this item returns."
+msgstr ""
+
+#: includes/Settings.php:30
+msgid "Show the number of people waiting"
+msgstr ""
+
+#: includes/Settings.php:31
+msgid "Minimum to display the count"
+msgstr ""
+
+#: includes/Settings.php:32
+msgid "Offer alerts for sold-out options hidden by WooCommerce"
+msgstr ""
+
+#: includes/Settings.php:33
+msgid "Allow signups for backordered items"
+msgstr ""
+
+#: includes/Settings.php:35
+msgid "Privacy and spam protection"
+msgstr ""
+
+#: includes/Settings.php:36
+msgid "Require a consent checkbox"
+msgstr ""
+
+#: includes/Settings.php:37
+msgid "Consent text"
+msgstr ""
+
+#: includes/Settings.php:37
+msgid "Email me once when this item is back in stock."
+msgstr ""
+
+#: includes/Settings.php:38
+msgid "Require confirmation by email"
+msgstr ""
+
+#: includes/Settings.php:39
+msgid "Confirmation instructions"
+msgstr ""
+
+#: includes/Settings.php:39
+msgid "Check your inbox to confirm your stock alert."
+msgstr ""
+
+#: includes/Settings.php:40
+msgid "Signups per IP per hour"
+msgstr ""
+
+#: includes/Settings.php:41
+msgid "Signups per email address per hour"
+msgstr ""
+
+#: includes/Settings.php:42
+msgid "Minimum seconds before submission"
+msgstr ""
+
+#: includes/Settings.php:43
+msgid "Days to keep unconfirmed requests"
+msgstr ""
+
+#: includes/Settings.php:44
+msgid "Days to keep waiting requests (0 keeps them indefinitely)"
+msgstr ""
+
+#: includes/Settings.php:45
+msgid "Days to keep sent or failed requests"
+msgstr ""
+
+#: includes/Settings.php:47
+msgid "Delivery"
+msgstr ""
+
+#: includes/Settings.php:48
+msgid "Emails per batch"
+msgstr ""
+
+#: includes/Settings.php:49
+msgid "Seconds to wait after a restock"
+msgstr ""
+
+#: includes/Settings.php:51
+msgid "Products list"
+msgstr ""
+
+#: includes/Settings.php:52
+msgid "Show the waitlist count column"
+msgstr ""
+
+#: includes/Settings.php:54
+msgid "Data on uninstall"
+msgstr ""
+
+#: includes/Settings.php:55
+msgid "Delete waitlist entries and settings when the plugin is deleted"
+msgstr ""
+
+#. translators: 1: product name, 2: store name.
+#: templates/emails/back-in-stock.php:33
+#: templates/emails/plain/back-in-stock.php:24
+#, php-format
+msgid "Good news! %1$s is back in stock at %2$s."
+msgstr ""
+
+#: templates/emails/back-in-stock.php:43
+#: templates/emails/plain/back-in-stock.php:29
+msgid "View product"
+msgstr ""
+
+#: templates/emails/back-in-stock.php:48
+#: templates/emails/plain/back-in-stock.php:33
+msgid "You’re getting this email because you asked to be told when this item was back in stock."
+msgstr ""
+
+#: templates/emails/back-in-stock.php:48
+#: templates/emails/plain/back-in-stock.php:34
+msgid "Remove my alert"
+msgstr ""
+
+#. translators: 1: product name, 2: store name.
+#: templates/emails/confirm-stock-alert.php:34
+#: templates/emails/plain/confirm-stock-alert.php:25
+#, php-format
+msgid "Please confirm you want an email when %1$s is back in stock at %2$s."
+msgstr ""
+
+#: templates/emails/confirm-stock-alert.php:37
+#: templates/emails/plain/confirm-stock-alert.php:26
+msgid "Confirm alert"
+msgstr ""
+
+#. translators: %s: number of days before confirmation expires.
+#: templates/emails/confirm-stock-alert.php:41
+#: templates/emails/plain/confirm-stock-alert.php:28
+#, php-format
+msgid "If you didn’t ask for this, ignore this email. The request expires in %s day."
+msgid_plural "If you didn’t ask for this, ignore this email. The request expires in %s days."
+msgstr[0] ""
+msgstr[1] ""
+
+#: templates/form.php:24
+msgid "We couldn’t submit your request. Please try again."
+msgstr ""
+
+#: templates/form.php:29
+msgid "Sold-out option"
+msgstr ""
+
+#: templates/form.php:31
+msgid "Choose an option"
+msgstr ""
+
+#: templates/form.php:49
+msgid "Leave this field empty"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "100 Automation ideas"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "30-day trial."
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "AI Search Studio"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "AI ideas & a business-focused content calendar"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Add to Cart text & trust messages"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Automate the work"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Branded HTML invoices to download, email or print to PDF"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Build visibility"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Catalog mode & quote requests"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Classic checkout fields, delivery notes & referral question"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Custom thank-you redirects"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Customer CSV exports"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Customer and reporting features"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Customer company & tax details"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Customers & reporting"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Explore 100+ independent news sites & niche blogs through NewsPass"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Free local tools. Account and plan requirements apply to connected features."
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Free plugin. Paid connector service and Google Workspace Studio required."
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Free-shipping progress bar"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Get Studio on WordPress.org"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Google Workspace™ Studio"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Improve shopping, streamline orders and bring customers back. One modular plugin. Enable only what your store needs."
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Less plugin clutter."
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Log new WooCommerce orders in Google Sheets"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Minimum order amount or quantity"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Monthly sales reports by email"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "More sales tools."
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "More tools. More possibilities."
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "One-time bulk email campaigns"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Optional tools from our partner Sitetrail"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Order and fulfillment features"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Orders & fulfilment"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Paid licence required afterwards."
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Per-product follow-up emails"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Product & variation restock alerts"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Product badges"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Product tabs & size guides"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Send low-stock alerts through Gmail"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Separate order & invoice numbers"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Shopping & checkout"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Shopping and conversion features"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Sitetrail Connector for"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Sitetrail Connector for Google Workspace Studio icon"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Sitetrail Google Workspace Studio connector promotion"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Sitetrail PR SEO and AI Search Studio promotion"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Sitetrail PR, SEO &"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Sitetrail PR, SEO and AI Search Studio icon"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Staff activity feed & notification bell"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Supplier & dropship order emails"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Templates, coverage tracking & an “As featured in” showcase"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "The WooCommerce toolkit"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Try WooToolbox free"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "Use Gemini to prepare product drafts and WordPress content"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "View connector on WordPress.org"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "WooToolbox"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "WooToolbox icon"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "WooToolbox promotion"
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "behind your store."
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "beyond your website."
+msgstr ""
+
+#: includes/Admin/Recommendations.php
+msgid "by Sitetrail"
+msgstr ""

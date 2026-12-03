@@ -1,0 +1,20 @@
+.sitetrail-bisn-form {
+	background: #f7f9fc;
+	border: 1px solid #dce4ee;
+	border-radius: 12px;
+	color: #172a40;
+	display: grid;
+	gap: .7rem;
+	margin-block: .9rem;
+	padding: 1rem;
+	position: relative;
+}
+
+.sitetrail-bisn-form__heading { margin: 0; font-weight: 600; }
+.sitetrail-bisn-form__count { margin: 0; font-size: .9em; }
+.sitetrail-bisn-form input[type="email"] { box-sizing: border-box; display: block; inline-size: 100%; margin-block-start: .35rem; max-inline-size: 24rem; }
+.sitetrail-bisn-form button { justify-self: start; cursor: pointer; }
+.sitetrail-bisn-form button:disabled { cursor: progress; }
+.sitetrail-bisn-form__message:empty { display: none; }
+.sitetrail-bisn-form__hp { position: absolute; inset-inline-start: -9999px; }
+.sitetrail-bisn-variations[hidden] { display: none; }
